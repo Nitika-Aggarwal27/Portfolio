@@ -148,3 +148,42 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   .portrait-halo{height:345px}
   .portrait-stage:before{height:350px}
 }
+
+/* Phone fit refinements */
+@media(max-width:520px){
+  html,body,#root,.site-shell{width:100%;max-width:100%;overflow-x:clip}
+  .nav{width:calc(100% - 20px);max-width:calc(100vw - 20px);height:58px;min-height:58px;padding:0 9px;gap:7px;flex-wrap:nowrap;overflow:hidden}
+  .brand{flex:0 0 auto;white-space:nowrap;font-size:15px}
+  .navlinks{display:flex;flex:1 1 0;min-width:0;gap:8px;overflow-x:auto;overflow-y:hidden;white-space:nowrap;scrollbar-width:none;overscroll-behavior-x:contain}
+  .navlinks::-webkit-scrollbar{display:none}
+  .navlinks a{display:block!important;flex:0 0 auto;padding:6px 0;font-size:10px;white-space:nowrap}
+  .theme-toggle{flex:0 0 32px;width:32px;height:32px;padding:0}
+  .nav-cta{display:inline-flex;flex:0 0 auto;align-items:center;gap:4px;min-width:max-content;width:auto;padding:9px 8px;border-radius:13px;font-size:10px;line-height:1;white-space:nowrap}
+  .wrap{width:calc(100% - 28px);max-width:100%}
+  .projects{width:100%;max-width:100%;margin-left:0;margin-right:0;padding-left:14px;padding-right:14px}
+  .about-grid,.project-grid,.timeline{grid-template-columns:minmax(0,1fr)}
+  .skill-grid,.steps{grid-template-columns:minmax(0,1fr)}
+  .values{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about-grid>*,.project-grid>*,.timeline>*,.skill-grid>*,.steps>*,.values>*{min-width:0}
+  .about-card,.project,.milestone,.skill-tile,.step,.value{min-width:0;overflow-wrap:anywhere}
+  .portrait-stage{overflow:hidden;transform:none!important;animation:none!important}
+  .portrait-frame,.portrait-halo,.float-card,.orbit,.project-icon,.contact-spark,.cloud{animation:none!important}
+  .portrait-frame,.float-card,.orbit{transform:none}
+  .hero-copy>*,.reveal{animation:none!important;transform:none!important;filter:none!important}
+  .reveal{opacity:1!important}
+}
+@media(max-width:360px){
+  .nav{gap:5px;padding:0 7px}
+  .brand{font-size:14px}
+  .navlinks{gap:6px}
+  .navlinks a{font-size:9px}
+  .theme-toggle{flex-basis:30px;width:30px;height:30px}
+  .nav-cta{padding:8px 6px;font-size:9px}
+  .values{grid-template-columns:minmax(0,1fr)}
+}
+/* Portfolio-themed scrollbars */
+html{scrollbar-color:var(--purple) var(--bg);scrollbar-width:thin}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--lav),var(--purple));border:2px solid var(--bg);border-radius:999px}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--purple),var(--deep))}
