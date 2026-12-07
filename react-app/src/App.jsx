@@ -13,9 +13,9 @@ export default function App(){
   const cursor=cursorRef.current,move=e=>{if(cursor){cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'}},over=e=>cursor?.classList.toggle('hover',!!e.target.closest('a,button'));
   if(matchMedia('(pointer:fine)').matches){document.addEventListener('pointermove',move);document.addEventListener('pointerover',over)}
   const ctx=gsap.context(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-   gsap.from('.hero-copy > *',{y:22,opacity:0,duration:.72,stagger:.11,ease:'power2.out',delay:.08});
-   gsap.from('.portrait-stage',{x:34,opacity:0,duration:1,ease:'power2.out',delay:.2});
-   gsap.utils.toArray('.reveal').forEach(el=>gsap.fromTo(el,{y:34,opacity:0},{y:0,opacity:1,duration:.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 86%',once:true}}));
+   gsap.from('.hero-copy > *',{y:22,duration:.72,stagger:.11,ease:'power2.out',delay:.08});
+   gsap.from('.portrait-stage',{x:34,duration:1,ease:'power2.out',delay:.2});
+   gsap.utils.toArray('.reveal').forEach(el=>gsap.fromTo(el,{y:34},{y:0,duration:.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 86%',once:true}}));
    gsap.to('.orbit',{rotation:360,duration:12,repeat:-1,ease:'none'});
    gsap.to('.project-icon',{y:-8,rotation:7,duration:2.2,yoyo:true,repeat:-1,stagger:.25,ease:'sine.inOut'});
    gsap.to('.contact-spark',{scale:1.12,opacity:.7,duration:1.5,yoyo:true,repeat:-1,stagger:.3,ease:'sine.inOut'});

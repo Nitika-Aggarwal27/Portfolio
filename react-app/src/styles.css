@@ -118,7 +118,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(max-width:520px){.nav:focus-within{scroll-margin-top:12px}.hero-socials{gap:9px}.social-button{padding:9px 12px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.social-button,.navlinks a,.button,.nav-cta,.project,.skill-tile{transition:none!important}}
 
-.hero-copy>*{animation:none!important}.portrait-stage{animation:none!important}.reveal{opacity:0;transform:none;filter:none}.reveal.visible{opacity:1;transform:none;filter:none}
+.hero-copy>*{animation:none!important}.portrait-stage{animation:none!important}.reveal{opacity:1;transform:none;filter:none}.reveal.visible{opacity:1;transform:none;filter:none}
 
 .contact-actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}.resume-button{background:linear-gradient(145deg,#6846a5,#4b307c);box-shadow:6px 7px 14px #b998d0,-4px -4px 12px #f7eaff}.resume-button:hover{box-shadow:7px 9px 18px #aa8ac7,-5px -5px 14px #fff}
 /* Mobile hero: tighten the copy and portrait into one balanced first-screen flow */
